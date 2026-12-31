@@ -67,3 +67,7 @@ __pycache__/
 manuscript/.aux/
 *.abs
 *.xdv
+
+# kimix editor artifacts
+.kimix-arti/
+.kimix-artifact.json
