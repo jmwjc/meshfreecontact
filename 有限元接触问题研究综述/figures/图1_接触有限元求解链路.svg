@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B9C7D3"/></marker><marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C08A2E"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;}</style>
+<text x="800" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#183B56">有限元接触问题的求解链路：三个正交选择与两个反馈环</text>
+<text x="800" y="83" text-anchor="middle" font-size="18" fill="#627383">离散方式、约束施加与求解器可独立组合；接触搜索和收敛校核贯穿全过程</text>
+<line x1="265.0" y1="180" x2="307.0" y2="180" stroke="#B9C7D3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="565.0" y1="180" x2="607.0" y2="180" stroke="#B9C7D3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="865.0" y1="180" x2="907.0" y2="180" stroke="#B9C7D3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1165.0" y1="180" x2="1207.0" y2="180" stroke="#B9C7D3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1340" y1="243" x2="1340" y2="419" stroke="#B9C7D3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="1215.0" y1="490" x2="933.0" y2="490" stroke="#B9C7D3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<line x1="675.0" y1="490" x2="393.0" y2="490" stroke="#B9C7D3" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M 285 425 C 330 330, 570 300, 666 251" fill="none" stroke="#C08A2E" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#arrowGold)"/>
+<path d="M 380 455 C 680 360, 1100 360, 1290 249" fill="none" stroke="#C08A2E" stroke-width="2.5" stroke-dasharray="9 7" marker-end="url(#arrowGold)"/>
+<rect x="15.0" y="117.0" width="250" height="126" rx="18" fill="white" stroke="#183B56" stroke-width="3"/>
+<text x="140" y="161" text-anchor="middle" font-size="20" font-weight="700" fill="#183B56">连续模型</text>
+<text x="140" y="195" text-anchor="middle" font-size="16" fill="#183B56">平衡方程＋材料本构</text>
+<text x="140" y="223" text-anchor="middle" font-size="16" fill="#183B56">法向／切向界面定律</text>
+<rect x="315.0" y="117.0" width="250" height="126" rx="18" fill="white" stroke="#2F6B9A" stroke-width="3"/>
+<text x="440" y="161" text-anchor="middle" font-size="20" font-weight="700" fill="#2F6B9A">弱形式</text>
+<text x="440" y="195" text-anchor="middle" font-size="16" fill="#2F6B9A">变分不等式</text>
+<text x="440" y="223" text-anchor="middle" font-size="16" fill="#2F6B9A">或混合鞍点形式</text>
+<rect x="615.0" y="117.0" width="250" height="126" rx="18" fill="white" stroke="#4A8FA5" stroke-width="3"/>
+<text x="740" y="161" text-anchor="middle" font-size="20" font-weight="700" fill="#4A8FA5">界面离散</text>
+<text x="740" y="195" text-anchor="middle" font-size="16" fill="#4A8FA5">NTS／段对段／Mortar</text>
+<text x="740" y="223" text-anchor="middle" font-size="16" fill="#4A8FA5">高阶／等几何</text>
+<rect x="915.0" y="117.0" width="250" height="126" rx="18" fill="white" stroke="#3A7D78" stroke-width="3"/>
+<text x="1040" y="161" text-anchor="middle" font-size="20" font-weight="700" fill="#3A7D78">约束施加</text>
+<text x="1040" y="195" text-anchor="middle" font-size="16" fill="#3A7D78">罚函数／乘子／增广</text>
+<text x="1040" y="223" text-anchor="middle" font-size="16" fill="#3A7D78">Nitsche／内点</text>
+<rect x="1215.0" y="117.0" width="250" height="126" rx="18" fill="white" stroke="#C08A2E" stroke-width="3"/>
+<text x="1340" y="161" text-anchor="middle" font-size="20" font-weight="700" fill="#C08A2E">非光滑求解</text>
+<text x="1340" y="195" text-anchor="middle" font-size="16" fill="#C08A2E">活动集／半光滑 Newton</text>
+<text x="1340" y="223" text-anchor="middle" font-size="16" fill="#C08A2E">一致线性化</text>
+<rect x="1215.0" y="427.0" width="250" height="126" rx="18" fill="white" stroke="#A75D45" stroke-width="3"/>
+<text x="1340" y="471" text-anchor="middle" font-size="20" font-weight="700" fill="#A75D45">线性与并行求解</text>
+<text x="1340" y="505" text-anchor="middle" font-size="16" fill="#A75D45">凝聚／Schur 补</text>
+<text x="1340" y="533" text-anchor="middle" font-size="16" fill="#A75D45">AMG／区域分解</text>
+<rect x="675.0" y="427.0" width="250" height="126" rx="18" fill="white" stroke="#183B56" stroke-width="3"/>
+<text x="800" y="471" text-anchor="middle" font-size="20" font-weight="700" fill="#183B56">校核与输出</text>
+<text x="800" y="505" text-anchor="middle" font-size="16" fill="#183B56">穿透／压力／黏滑区</text>
+<text x="800" y="533" text-anchor="middle" font-size="16" fill="#183B56">能量／网格与试验验证</text>
+<rect x="135.0" y="427.0" width="250" height="126" rx="18" fill="white" stroke="#2F6B9A" stroke-width="3"/>
+<text x="260" y="471" text-anchor="middle" font-size="20" font-weight="700" fill="#2F6B9A">状态更新</text>
+<text x="260" y="505" text-anchor="middle" font-size="16" fill="#2F6B9A">接触搜索／活动集</text>
+<text x="260" y="533" text-anchor="middle" font-size="16" fill="#2F6B9A">历史变量／时间步</text>
+<text x="800" y="690" text-anchor="middle" font-size="17" fill="#627383">虚线：状态更新可能改变投影关系、积分分段、活动集与切线矩阵，因此接触几何和非线性求解不能彻底解耦。</text>
+</svg>

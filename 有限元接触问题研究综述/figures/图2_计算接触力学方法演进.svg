@@ -1,0 +1,441 @@
+<svg width="1600" height="700" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 1600 700">
+<rect width="1600" height="700" x="0" y="0" fill="#FFFFFF"></rect>
+<text dominant-baseline="central" text-anchor="start" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(70 662)" fill="#627383">注：时间轴为代表性文献节点，用于展示方法重心变化，不等同于完整的优先权或技术替代关系。</text>
+<path d="M70.5 135L70.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M254.5 135L254.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M439.5 135L439.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M623.5 135L623.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M807.5 135L807.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M992.5 135L992.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M1176.5 135L1176.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M1360.5 135L1360.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M1545.5 135L1545.5 605" fill="none" pointer-events="visible" stroke="#EDF1F5" class="zr1-cls-13"></path>
+<path d="M70 605.5L1545 605.5" fill="none" pointer-events="visible" stroke="#B9C7D3" stroke-linecap="round" class="zr1-cls-13"></path>
+<path d="M70.5 605L70.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<path d="M254.5 605L254.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<path d="M439.5 605L439.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<path d="M623.5 605L623.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<path d="M807.5 605L807.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<path d="M992.5 605L992.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<path d="M1176.5 605L1176.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<path d="M1360.5 605L1360.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<path d="M1545.5 605L1545.5 610" fill="none" pointer-events="visible" stroke="#B9C7D3" class="zr1-cls-13"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(70 613)" fill="#627383">1973</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(254.375 613)" fill="#627383">1980</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(438.75 613)" fill="#627383">1987</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(623.125 613)" fill="#627383">1994</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(807.5 613)" fill="#627383">2001</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(991.875 613)" fill="#627383">2008</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(1176.25 613)" fill="#627383">2015</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(1360.625 613)" fill="#627383">2022</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:14px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="7" transform="translate(1545 613)" fill="#627383">2029</text>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,149.0179,370)" fill="#183B56" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr1-cls-14 zr1-cls-15"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,386.0714,370)" fill="#2F6B9A" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr1-cls-16 zr1-cls-17"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,544.1071,370)" fill="#C08A2E" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr1-cls-18 zr1-cls-19"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,702.1429,370)" fill="#A75D45" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="3" ecmeta_ssr_type="chart" class="zr1-cls-20 zr1-cls-21"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,781.1607,370)" fill="#3A7D78" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="4" ecmeta_ssr_type="chart" class="zr1-cls-22 zr1-cls-23"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,886.5179,370)" fill="#4A8FA5" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="5" ecmeta_ssr_type="chart" class="zr1-cls-24 zr1-cls-25"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,1018.2143,370)" fill="#C08A2E" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="6" ecmeta_ssr_type="chart" class="zr1-cls-26 zr1-cls-19"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,1149.9107,370)" fill="#4A8FA5" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="7" ecmeta_ssr_type="chart" class="zr1-cls-27 zr1-cls-25"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,1307.9464,370)" fill="#2F6B9A" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="8" ecmeta_ssr_type="chart" class="zr1-cls-28 zr1-cls-17"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,1386.9643,370)" fill="#183B56" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="9" ecmeta_ssr_type="chart" class="zr1-cls-29 zr1-cls-15"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(9,0,0,9,1465.9821,370)" fill="#A75D45" fill-opacity="0.8" stroke="#FFFFFF" stroke-width="0.3333333333333333" stroke-opacity="0.8" ecmeta_series_index="1" ecmeta_data_index="10" ecmeta_ssr_type="chart" class="zr1-cls-30 zr1-cls-21"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,149.0179,219.6)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="0" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-31 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,386.0714,520.4)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="1" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-32 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,544.1071,219.6)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="2" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-33 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,702.1429,520.4)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="3" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-34 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,781.1607,219.6)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="4" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-35 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,886.5179,520.4)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="5" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-36 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,1018.2143,219.6)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="6" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-37 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,1149.9107,520.4)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="7" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-38 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,1307.9464,219.6)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="8" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-39 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,1386.9643,520.4)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="9" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-40 zr1-cls-13"></path>
+<path d="M1 0A1 1 0 1 1 1 -0.1A1 1 0 0 1 1 0" transform="matrix(0.5,0,0,0.5,1465.9821,219.6)" fill="none" pointer-events="visible" fill-opacity="0.8" ecmeta_series_index="2" ecmeta_data_index="10" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-41 zr1-cls-13"></path>
+<path d="M-56 -26L56 -26A5 5 0 0 1 61 -21L61 21A5 5 0 0 1 56 26L-56 26A5 5 0 0 1 -61 21L-61 -21A5 5 0 0 1 -56 -26" transform="translate(149.0179 219.6)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(149.0179 219.6)" fill="#183B56" fill-opacity="0.8">1976</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(149.0179 219.6)" fill="#183B56" fill-opacity="0.8">接触—冲击有限元</text>
+<path d="M-43 -26L43 -26A5 5 0 0 1 48 -21L48 21A5 5 0 0 1 43 26L-43 26A5 5 0 0 1 -48 21L-48 -21A5 5 0 0 1 -43 -26" transform="translate(386.0714 520.4)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(386.0714 520.4)" fill="#183B56" fill-opacity="0.8">1985</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(386.0714 520.4)" fill="#183B56" fill-opacity="0.8">扰动拉格朗日</text>
+<path d="M-75.2 -26L75.2 -26A5 5 0 0 1 80.2 -21L80.2 21A5 5 0 0 1 75.2 26L-75.2 26A5 5 0 0 1 -80.2 21L-80.2 -21A5 5 0 0 1 -75.2 -26" transform="translate(544.1071 219.6)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(544.1071 219.6)" fill="#183B56" fill-opacity="0.8">1991</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" xml:space="preserve" y="9" transform="translate(544.1071 219.6)" fill="#183B56" fill-opacity="0.8">混合摩擦 Newton 型算法</text>
+<path d="M-56 -26L56 -26A5 5 0 0 1 61 -21L61 21A5 5 0 0 1 56 26L-56 26A5 5 0 0 1 -61 21L-61 -21A5 5 0 0 1 -56 -26" transform="translate(702.1429 520.4)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(702.1429 520.4)" fill="#183B56" fill-opacity="0.8">1997</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(702.1429 520.4)" fill="#183B56" fill-opacity="0.8">能量守恒动力接触</text>
+<path d="M-69 -26L69 -26A5 5 0 0 1 74 -21L74 21A5 5 0 0 1 69 26L-69 26A5 5 0 0 1 -74 21L-74 -21A5 5 0 0 1 -69 -26" transform="translate(781.1607 219.6)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(781.1607 219.6)" fill="#183B56" fill-opacity="0.8">2000</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(781.1607 219.6)" fill="#183B56" fill-opacity="0.8">对偶拉格朗日乘子空间</text>
+<path d="M-57.1 -26L57.1 -26A5 5 0 0 1 62.1 -21L62.1 21A5 5 0 0 1 57.1 26L-57.1 26A5 5 0 0 1 -62.1 21L-62.1 -21A5 5 0 0 1 -57.1 -26" transform="translate(886.5179 520.4)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(886.5179 520.4)" fill="#183B56" fill-opacity="0.8">2004</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" xml:space="preserve" y="9" transform="translate(886.5179 520.4)" fill="#183B56" fill-opacity="0.8">三维大变形 Mortar</text>
+<path d="M-56 -26L56 -26A5 5 0 0 1 61 -21L61 21A5 5 0 0 1 56 26L-56 26A5 5 0 0 1 -61 21L-61 -21A5 5 0 0 1 -56 -26" transform="translate(1018.2143 219.6)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(1018.2143 219.6)" fill="#183B56" fill-opacity="0.8">2009</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(1018.2143 219.6)" fill="#183B56" fill-opacity="0.8">原始—对偶活动集</text>
+<path d="M-56 -26L56 -26A5 5 0 0 1 61 -21L61 21A5 5 0 0 1 56 26L-56 26A5 5 0 0 1 -61 21L-61 -21A5 5 0 0 1 -56 -26" transform="translate(1149.9107 520.4)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(1149.9107 520.4)" fill="#183B56" fill-opacity="0.8">2014</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(1149.9107 520.4)" fill="#183B56" fill-opacity="0.8">等几何接触体系化</text>
+<path d="M-56 -26L56 -26A5 5 0 0 1 61 -21L61 21A5 5 0 0 1 56 26L-56 26A5 5 0 0 1 -61 21L-61 -21A5 5 0 0 1 -56 -26" transform="translate(1307.9464 219.6)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(1307.9464 219.6)" fill="#183B56" fill-opacity="0.8">2020</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(1307.9464 219.6)" fill="#183B56" fill-opacity="0.8">精确罚方法新进展</text>
+<path d="M-75.5 -26L75.5 -26A5 5 0 0 1 80.5 -21L80.5 21A5 5 0 0 1 75.5 26L-75.5 26A5 5 0 0 1 -80.5 21L-80.5 -21A5 5 0 0 1 -75.5 -26" transform="translate(1386.9643 520.4)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(1386.9643 520.4)" fill="#183B56" fill-opacity="0.8">2023</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(1386.9643 520.4)" fill="#183B56" fill-opacity="0.8">接触与摩擦数值分析专著</text>
+<path d="M-56 -26L56 -26A5 5 0 0 1 61 -21L61 21A5 5 0 0 1 56 26L-56 26A5 5 0 0 1 -61 21L-61 -21A5 5 0 0 1 -56 -26" transform="translate(1465.9821 219.6)" fill="#F7F9FB" fill-opacity="0.8" stroke="#D8E1E8" stroke-width="2" paint-order="stroke" stroke-opacity="0.8" class="zr1-cls-42"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="-9" transform="translate(1465.9821 219.6)" fill="#183B56" fill-opacity="0.8">2026</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:13px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:600;" y="9" transform="translate(1465.9821 219.6)" fill="#183B56" fill-opacity="0.8">摩擦接触降阶综述</text>
+<g clip-path="url(#zr1-c0)">
+<path d="M70 370L1545 370" fill="none" pointer-events="visible" stroke="#B9C7D3" stroke-width="3" stroke-linejoin="bevel" class="zr1-cls-13"></path>
+</g>
+<path d="M149 370L149 247.8" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="0" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M386 370L386 492.2" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M544 370L544 247.8" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="2" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M702 370L702 492.2" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="3" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M781 370L781 247.8" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="4" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M887 370L887 492.2" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="5" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M1018 370L1018 247.8" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="6" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M1150 370L1150 492.2" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="7" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M1308 370L1308 247.8" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="8" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M1387 370L1387 492.2" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="9" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M1466 370L1466 247.8" fill="none" pointer-events="visible" stroke="#C7D2DB" stroke-width="1.5" stroke-dasharray="6,3" ecmeta_series_index="1" ecmeta_data_index="10" ecmeta_ssr_type="chart" ecmeta_silent="true" class="zr1-cls-13"></path>
+<path d="M-290 -5l580 0l0 60l-580 0Z" transform="translate(800 25)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#ccc" stroke-width="0" class="zr1-cls-13"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:25px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;font-weight:700;" y="12.5" transform="translate(800 25)" fill="#464646">计算接触力学的代表性方法演进（1976—2026）</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:15px;font-family:Noto Sans CJK SC, Microsoft YaHei, sans-serif;" y="42.5" transform="translate(800 25)" fill="#6E7079">主线由“约束可施加”发展到“变分一致、能量一致、高阶光滑与大规模／降阶计算”</text>
+<defs >
+<clipPath id="zr1-c0">
+<path d="M68 133.5l1479 0l0 473l-1479 0Z" fill="#000" class="zr1-cls-43 zr1-cls-13"></path>
+</clipPath>
+</defs>
+<style ><![CDATA[
+.zr1-cls-13:hover {
+pointer-events:none;
+}
+.zr1-cls-14 {
+animation:zr1-ani-0 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-15:hover {
+cursor:pointer;
+fill:rgba(26,64,94,1);
+}
+.zr1-cls-16 {
+animation:zr1-ani-1 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-17:hover {
+cursor:pointer;
+fill:rgba(51,117,169,1);
+}
+.zr1-cls-18 {
+animation:zr1-ani-2 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-19:hover {
+cursor:pointer;
+fill:rgba(211,151,50,1);
+}
+.zr1-cls-20 {
+animation:zr1-ani-3 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-21:hover {
+cursor:pointer;
+fill:rgba(183,102,75,1);
+}
+.zr1-cls-22 {
+animation:zr1-ani-4 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-23:hover {
+cursor:pointer;
+fill:rgba(63,137,132,1);
+}
+.zr1-cls-24 {
+animation:zr1-ani-5 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-25:hover {
+cursor:pointer;
+fill:rgba(81,157,181,1);
+}
+.zr1-cls-26 {
+animation:zr1-ani-6 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-27 {
+animation:zr1-ani-7 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-28 {
+animation:zr1-ani-8 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-29 {
+animation:zr1-ani-9 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-30 {
+animation:zr1-ani-10 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-31 {
+animation:zr1-ani-11 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-32 {
+animation:zr1-ani-12 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-33 {
+animation:zr1-ani-13 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-34 {
+animation:zr1-ani-14 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-35 {
+animation:zr1-ani-15 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-36 {
+animation:zr1-ani-16 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-37 {
+animation:zr1-ani-17 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-38 {
+animation:zr1-ani-18 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-39 {
+animation:zr1-ani-19 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-40 {
+animation:zr1-ani-20 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-41 {
+animation:zr1-ani-21 1s cubic-bezier(0.65,0,0.35,1) both;
+}
+.zr1-cls-42:hover {
+cursor:pointer;
+fill:rgba(255,255,255,1);
+}
+.zr1-cls-43 {
+animation:zr1-ani-22 1s linear both;
+}
+@keyframes zr1-ani-0 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-1 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-2 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-3 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-4 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-5 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-6 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-7 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-8 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-9 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-10 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(9,9);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-11 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-12 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-13 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-14 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-15 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-16 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-17 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-18 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-19 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-20 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-21 {
+0% {
+transform:scale(0,0);
+opacity:0;
+}
+100% {
+transform:scale(0.5,0.5);
+opacity:0.8;
+}
+}
+@keyframes zr1-ani-22 {
+0% {
+d:path("M68 133.5l0 0l0 473l0 0Z");
+}
+100% {
+d:path("M68 133.5l1479 0l0 473l-1479 0Z");
+}
+}
+]]>
+
+</style>
+</svg>
