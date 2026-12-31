@@ -1,0 +1,15 @@
+[package]
+name = "contact-programs"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# One case = one file under src/bin/, run with
+#   cargo run --bin <case>            (from programs/)
+# The discretization core lives in the sibling crate ../../ansatz.
+[dependencies]
+ansatz = { path = "../../ansatz" }
+faer = "0.24.4"
+
+[profile.release]
+debug = 1
